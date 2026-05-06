@@ -1,0 +1,4 @@
+2026-04-29 10:50:52.778 [info] update#setState idle
+2026-04-29 10:51:10.567 [error] Blocked vscode-webview request vscode-webview://05r5l23brh9pk0cul3394r4jd38ektnhbmaonfhk5n5imf585fe3/index.html?id=2ea1d337-1212-4bef-96f1-adf04ec080cb&parentId=1&origin=2ea1d337-1212-4bef-96f1-adf04ec080cb&swVersion=4&extensionId=&platform=electron&vscode-resource-base-authority=vscode-resource.vscode-cdn.net&parentOrigin=vscode-file%3A%2F%2Fvscode-app&disableServiceWorker=true
+2026-04-29 10:51:22.780 [info] update#setState checking for updates
+2026-04-29 10:51:22.782 [info] update#setState idle

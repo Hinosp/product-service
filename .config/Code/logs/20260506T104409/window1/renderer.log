@@ -1,0 +1,10 @@
+2026-05-06 10:44:16.765 [info] Started local extension host with pid 3105.
+2026-05-06 10:44:19.813 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2026-05-06 10:44:45.675 [info] [perf] Render performance baseline is 58ms
+2026-05-06 10:44:45.681 [error] Error: Fetch timeout: 20000ms
+    at xOo (vscode-file://vscode-app/snap/code/235/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:4895:50875)
+    at async qpt.logAndRequest (vscode-file://vscode-app/snap/code/235/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:935:10285)
+    at async M$e.doFetchAlerts (vscode-file://vscode-app/snap/code/235/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:5272:7988)
+    at async M$e.fetchAlerts (vscode-file://vscode-app/snap/code/235/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:5272:7896)
+2026-05-06 10:46:33.802 [error] [Extension Host] (node:3105) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(Use `exe --trace-deprecation ...` to show where the warning was created)

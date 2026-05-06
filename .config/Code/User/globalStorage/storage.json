@@ -1,0 +1,85 @@
+{
+    "telemetry.sqmId": "",
+    "telemetry.machineId": "f83a658049818c9c674df26f5d7b77088e3c09f0f6942aedda093725e63fff78",
+    "telemetry.devDeviceId": "c728ddbf-7730-4815-815a-ae598a63fd30",
+    "backupWorkspaces": {
+        "workspaces": [],
+        "folders": [
+            {
+                "folderUri": "file:///home/ubuntu/Desktop/user-service"
+            },
+            {
+                "folderUri": "file:///home/ubuntu/Desktop/product-service"
+            }
+        ],
+        "emptyWindows": []
+    },
+    "windowControlHeight": 35,
+    "profileAssociations": {
+        "workspaces": {
+            "file:///home/ubuntu/Desktop/user-service": "__default__profile__",
+            "file:///home/ubuntu/Desktop/product-service": "__default__profile__"
+        },
+        "emptyWindows": {}
+    },
+    "theme": "vs-dark",
+    "themeBackground": "#121314",
+    "windowSplash": {
+        "zoomLevel": 0,
+        "baseTheme": "vs-dark",
+        "colorInfo": {
+            "foreground": "#bfbfbf",
+            "background": "#121314",
+            "editorBackground": "#121314",
+            "titleBarBackground": "#191a1b",
+            "titleBarBorder": "#2a2b2c",
+            "activityBarBackground": "#191a1b",
+            "activityBarBorder": "#2a2b2c",
+            "sideBarBackground": "#191a1b",
+            "sideBarBorder": "#2a2b2c",
+            "statusBarBackground": "#191a1b",
+            "statusBarBorder": "#2a2b2c",
+            "statusBarNoFolderBackground": "#191a1b"
+        },
+        "layoutInfo": {
+            "sideBarSide": "left",
+            "editorPartMinWidth": 220,
+            "titleBarHeight": 35,
+            "activityBarWidth": 48,
+            "sideBarWidth": 0,
+            "auxiliaryBarWidth": 0,
+            "statusBarHeight": 22,
+            "windowBorder": false
+        }
+    },
+    "windowSplashWorkspaceOverride": {
+        "layoutInfo": {
+            "sideBarWidth": 223,
+            "auxiliaryBarWidth": 358,
+            "workspaces": {
+                "ac76802f673270d1b10e9d4e609b329d": {
+                    "sideBarVisible": false,
+                    "auxiliaryBarVisible": true
+                },
+                "d2548a2466a6134fdafaba7ec8963c62": {
+                    "sideBarVisible": false,
+                    "auxiliaryBarVisible": false
+                }
+            }
+        }
+    },
+    "windowsState": {
+        "lastActiveWindow": {
+            "folder": "file:///home/ubuntu/Desktop/product-service",
+            "backupPath": "/home/ubuntu/.config/Code/Backups/d18806d9cb9803fc651f7423c789da92",
+            "uiState": {
+                "mode": 0,
+                "x": 66,
+                "y": 32,
+                "width": 890,
+                "height": 578
+            }
+        },
+        "openedWindows": []
+    }
+}
