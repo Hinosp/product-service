@@ -15,7 +15,7 @@
     <link rel="stylesheet" href="chrome://browser/content/contentSearchUI.css" />
     <link rel="stylesheet" href="chrome://newtab/content/css/activity-stream.css" />
   </head>
-  <!-- Cached: Wed, 06 May 2026 03:23:55 GMT -->
+  <!-- Cached: Wed, 06 May 2026 03:28:57 GMT -->
   <body class="activity-stream">
     <div id="header-asrouter-container" role="presentation"></div>
     <div id="root">
@@ -2151,4 +2151,5 @@ window.__STARTUP_STATE__ = {
 	}
 };
 
-Ï¿Š«Q           iú´LIu’8ÿÿÿÿ       :about:home alt-data 1;17848,script version 20260204004611  p}
+ w¿æÀ           iúµyIu“
+ÿÿÿÿ       :about:home alt-data 1;17848,script version 20260204004611  p}
